@@ -2,7 +2,7 @@ export const profile = {
   name: "Mohammed Turkestani",
   title: "Cloud Engineer & CS Student",
   tagline:
-    "Building production-grade cloud systems — from multi-tenant SaaS to AI-powered mobile apps.",
+    "Learning by building projects.",
   blurb:
     "Final-year Computer Science student at Imam Abdulrahman Bin Faisal University, targeting cloud engineering roles. AWS Cloud Practitioner certified with hands-on project experience — currently architecting a multi-tenant SaaS HR platform and shipping an AI-powered nutrition app to iOS & Android.",
   location: "Eastern Province, Saudi Arabia",
@@ -117,13 +117,12 @@ export const leadership = [
     accent: "cyan",
   },
   {
-    title: "Technical Events Organizer",
-    org: "University Tech Clubs · 400+ Volunteer Hours",
+    title: "Core Organizer, CCSIT Club",
+    org: "College of Computer Science & IT · 400+ Volunteer Hours",
     period: "02/2024 – 06/2025",
     points: [
-      "Coordinated 15+ technical workshops across Web Development and Cloud Computing.",
-      "Managed logistics for 3 hackathons, each attracting 200+ participants.",
-      "Mentored 50+ students in coding and career development.",
+      "Helped organize 6+ technical events for the CCSIT student club.",
+      "Supported logistics for major university events attended by the Dean and University President.",
     ],
     accent: "violet",
   },

@@ -124,7 +124,7 @@ export default function Hero() {
           </a>
           <span className="text-zinc-700">·</span>
           <span className="font-mono text-xs text-zinc-500 tracking-wider">
-            AWS CCP · CS@IAU · 2026
+            CS@IAU · 2026
           </span>
         </motion.div>
 

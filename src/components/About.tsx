@@ -53,9 +53,9 @@ export default function About() {
             <p>{profile.blurb}</p>
             <p className="text-zinc-400 text-base">
               Beyond code, I lead — directing a team of 20+ scouts, organizing
-              hackathons that draw 200+ participants, and mentoring 50+ students
-              in coding and career development. I bring both engineering rigor
-              and people-first leadership to every team I join.
+              technical events for the CCSIT student club, and supporting major
+              university programs. I bring both engineering curiosity and
+              people-first teamwork to every group I join.
             </p>
             <div className="pt-4 flex flex-wrap items-center gap-3 font-mono text-xs">
               <span className="text-zinc-500">{education.school}</span>
