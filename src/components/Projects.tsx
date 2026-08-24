@@ -31,7 +31,7 @@ export default function Projects() {
         <div className="grid lg:grid-cols-2 gap-6">
           {projects.map((p, idx) => {
             const accent = accentMap[p.accent];
-            const Icon = p.name === "ERB" ? Server : Smartphone;
+            const Icon = p.name === "Midad" ? Server : Smartphone;
             const isLocked = p.status === "Private";
 
             return (

@@ -4,7 +4,7 @@ export const profile = {
   tagline:
     "Learning by building projects.",
   blurb:
-    "Final-year Computer Science student at Imam Abdulrahman Bin Faisal University, targeting cloud engineering roles. AWS Cloud Practitioner certified with hands-on project experience — currently architecting a multi-tenant SaaS HR platform and shipping an AI-powered nutrition app to iOS & Android.",
+    "Final-year Computer Science student at Imam Abdulrahman Bin Faisal University, targeting cloud engineering roles. AWS Cloud Practitioner certified with hands-on project experience — currently architecting a multi-tenant SaaS platform for non-profits and shipping an AI-powered nutrition app live on the App Store.",
   location: "Eastern Province, Saudi Arabia",
   email: "m.turkestani.code@gmail.com",
   phone: "0507949367",
@@ -42,12 +42,12 @@ export const skills = [
 
 export const projects = [
   {
-    name: "ERB",
-    subtitle: "HR Management System for Charities",
+    name: "Midad",
+    subtitle: "Tech Platform for Saudi Non-Profits",
     role: "Personal Project · Solo",
     period: "01/2026 – Present",
     description:
-      "A multi-tenant SaaS platform where each organization gets an isolated subdomain and dedicated PostgreSQL database. Role-based access control across 8 distinct roles, complete HR module including leave-request workflows with approval cycles and real-time QR code attendance tracking.",
+      "A multi-tenant SaaS platform for Saudi non-profit organizations — orphan care, food charities, mosque associations, and more. Each organization gets an isolated subdomain and dedicated PostgreSQL database, with centralized file and report access, dashboards for board members and staff, and a full ERP module including role-based access control and leave-request workflows.",
     stack: [
       "Laravel",
       "PostgreSQL",
@@ -59,15 +59,15 @@ export const projects = [
     accent: "violet",
     highlights: [
       "Isolated subdomain + dedicated DB per tenant",
+      "Centralized files, reports, and dashboards for board members & staff",
       "8 RBAC roles via Spatie Laravel Permission",
       "Real-time QR code attendance tracking",
-      "Targeting deployment on AWS KSA region",
     ],
   },
   {
-    name: "SmartBite",
+    name: "Qoot",
     subtitle: "AI Nutrition & Meal Planning App",
-    role: "Graduation Project · 5-person team",
+    role: "Graduation Project · Built with Mazen",
     period: "10/2025 – Present",
     description:
       "Cross-platform iOS & Android app delivering 6+ core features for the Saudi market. AI-powered personalized meal planning via Google Gemini 2.5 Flash, plus barcode food logging — all with full Arabic RTL support and bilingual content.",
@@ -78,14 +78,14 @@ export const projects = [
       "Edge Functions",
       "iOS & Android",
     ],
-    status: "TestFlight",
+    status: "App Store",
     accent: "cyan",
-    link: "https://testflight.apple.com/join/ha9VgR7V",
+    link: "https://apps.apple.com/sa/app/qoot/id6786033907",
     highlights: [
       "AI meal-plan generation with Gemini 2.5 Flash",
       "Barcode food logging",
       "Full Arabic RTL & bilingual content",
-      "Cross-platform (iOS & Android)",
+      "Live on the App Store",
     ],
   },
 ];
